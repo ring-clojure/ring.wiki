@@ -7,9 +7,9 @@ A web application developed for Ring consists of four components:
 
 ## Handlers
 
-Handlers are functions that define your web application. They take one argument, a map representing a HTTP request, and return a map representing the HTTP response.
+Handlers are functions that define your web application. **Synchronous** handlers take one argument, a map representing a HTTP request, and return a map representing the HTTP response.
 
-Let's take a look at an example:
+For example:
 
 ```clojure
 (defn what-is-my-ip [request]
@@ -20,7 +20,32 @@ Let's take a look at an example:
 
 This function returns a map that Ring can translate into a HTTP response. The response returns a plain text file that contains the IP address that was used to access the web application.
 
-The handler function can then be converted into a web application through a variety of different methods which will be covered in the next section.
+Handlers may also be **asynchronous**. Handlers of this type take three arguments: the request map, a response callback and an exception callback.
+
+For example:
+
+```clojure
+(defn what-is-my-ip [request respond raise]
+  (respond {:status 200
+            :headers {"Content-Type" "text/plain"}
+            :body (:remote-addr request)})
+```
+
+Because these the two types of handler have different arities, we can combine them into a handler that can be used synchronously or asynchronously:
+
+```clojure
+(defn what-is-my-ip
+  ([request]
+    {:status 200
+     :headers {"Content-Type" "text/plain"}
+     :body (:remote-addr request)})
+  ([request respond raise]
+    (respond (what-is-my-ip request))))
+```
+
+All official Ring middleware supports both types of handler, but for most purposes synchronous handlers are sufficient.
+
+The handler function can be converted into a web application through a variety of different methods which will be covered in the next section.
 
 ## Requests
 
