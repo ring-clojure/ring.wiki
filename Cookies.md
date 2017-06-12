@@ -29,6 +29,7 @@ As well as setting the value of the cookie, you can also set additional attribut
 * `:http-only` - restrict the cookie to HTTP if true (not accessible via e.g. JavaScript)
 * `:max-age` - the number of seconds until the cookie expires
 * `:expires` - a specific date and time the cookie expires
+* `:same-site` - Specify `:strict` or `:lax` to determine whether cookies should be sent with cross-site requests
 
 So if you wanted to have a secure cookie that expires in one hour, you'd use:
 
