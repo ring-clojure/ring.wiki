@@ -10,5 +10,5 @@ Reloading namespaces when a source file is edited can be useful for development.
   (GET "/" [] "hello world"))
 
 (def reloadable-app
-  (wrap-reload app))
+  (wrap-reload #'app))
 ```
