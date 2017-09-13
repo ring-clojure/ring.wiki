@@ -140,7 +140,7 @@ This middleware function adds a "Content-Type" header to every response generate
 (defn wrap-content-type [handler content-type]
   (fn
     ([request]
-      (-> (handler request) (content-type-response content-type))
+      (-> (handler request) (content-type-response content-type)))
     ([request respond raise]
       (handler request #(respond (content-type-response % content-type)) raise))))
 ```
