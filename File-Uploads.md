@@ -12,6 +12,11 @@ Uploading a file to a website requires multipart form handling, which Ring provi
 
 By default, uploads are stored in temporary files that are deleted an hour after being uploaded. This is handled by [ring.middleware.multipart-params.temp-file/temp-file-store](https://github.com/ring-clojure/ring/blob/1.6.2/ring-core/src/ring/middleware/multipart_params/temp_file.clj) function. 
 
+For example, 
+```
+curl -XPOST  "http://localhost:3000" -F file=@words.txt
+```
+
 This adds a `file` key to the `:params` map of the request where `:tempfile` is a `java.io.File` object that contains the uploaded data. You can use this to perform any further processing you want. 
 
 ```
