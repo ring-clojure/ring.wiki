@@ -31,7 +31,7 @@ For example:
             :body (:remote-addr request)})
 ```
 
-Because these the two types of handler have different arities, we can combine them into a handler that can be used synchronously or asynchronously:
+Because these two types of handler have different arities, we can combine them into a handler that can be used synchronously or asynchronously:
 
 ```clojure
 (defn what-is-my-ip
