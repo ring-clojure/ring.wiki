@@ -55,7 +55,7 @@
 
 ## Testing
 
-* [ring-mock](https://github.com/weavejester/ring-mock): Generate mock request maps for testing Ring applications
+* [ring-mock](https://github.com/ring-clojure/ring-mock): Generate mock request maps for testing Ring applications
 
 ## Utilities
 
