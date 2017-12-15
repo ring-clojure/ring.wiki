@@ -4,6 +4,10 @@ Ring is a low-level interface and library for building web applications in the [
 [2]: http://rack.github.io/
 [3]: http://wsgi.readthedocs.org/
 
+The latest version is:
+
+![](https://img.shields.io/clojars/v/ring/ring-core.svg)
+
 * [[Getting Started]]
 * [[Why Use Ring?]]
 * [[Concepts]]
@@ -20,6 +24,9 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Third-Party Libraries]]
 * [[Benchmarks]]
 * [[Examples]]
+* [[Available middleware]]
+* [[Setup for development]]
+* [[Setup for production]]
 
 ### Translations
 
