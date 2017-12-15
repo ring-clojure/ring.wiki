@@ -1,31 +1,20 @@
-There are two common ways of developing with Ring. The easier way is to use [Lein-Ring][1]. The more flexible way is to use the [reloaded workflow][2].
+## Component lifecycle management
 
-[1]: https://github.com/weavejester/lein-ring
-[2]: http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded
+The reloaded workflow was described first here [reloaded workflow][1].
 
-## Using Lein-Ring
+[1]:  http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded
 
-The Lein-Ring plugin is the most straightforward way. To use it, first add it to your project file:
+The reloaded workflow uses **components** that can be started or stopped, arranged together into a **system**. During development, the system is started in a running REPL. After source files are changed, the system is stopped, the source files reloaded, and the system started once more.
+This can be put into a single command or even attached to a shortcut.
 
-```clojure
-:plugins [[lein-ring "0.9.7"]]
-```
+A component could include stuff like
 
-You then need to tell it where your main handler function is. You can do this by adding the following option map to your project file:
+* reading configuration
+* database connection
+* running a Jetty server
 
-```clojure
-:ring {:handler your.app/handler}
-```
+A short list of libraries offering support for this approach:
 
-Once your project file is set up, you can use the following command to start a development server:
-
-```bash
-lein ring server
-```
-
-The server will automatically reload any modified files in your source directory.
-
-
-## Using the reloaded workflow
-
-The reloaded workflow uses **components** that can be started or stopped, arranged together into a **system**. During development, the system is started in a running REPL, and when source files change, the system is shut down, the source files reloaded, and the system started once more.
+* https://github.com/stuartsierra/component
+* https://github.com/weavejester/integrant
+* https://github.com/tolitius/mount
