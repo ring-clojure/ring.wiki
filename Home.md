@@ -24,7 +24,7 @@ The latest version is:
 * [[Third-Party Libraries]]
 * [[Benchmarks]]
 * [[Examples]]
-* [[Available middleware]]
+* [[Standard middleware]]
 * [[Setup for development]]
 * [[Setup for production]]
 
