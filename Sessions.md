@@ -31,7 +31,7 @@ To delete the session entirely, set the `:session` key on the response to `nil`:
       (assoc :session nil)))
 ```
 
-If you simply want to recreate the session, due to a privilege escalation for example, add the `:recreate` key to the session data. This will cause the session identifier, that is sent to the browser, to change.
+If you simply want to recreate the session, due to a privilege escalation for example, add the `:recreate` key to the session metadata. This will cause the session identifier that is sent to the browser to change.
 
 ```clojure
 (defn handler [request]
