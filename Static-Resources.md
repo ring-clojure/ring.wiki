@@ -8,6 +8,10 @@ One is `wrap-file`. This serves static content from a directory on the local fil
   (wrap-file your-handler "/var/www/public"))
 ```
 
+This will wrap a handler such that the directory at the given root-path is checked for
+a static file with which to respond to the request, proxying the request to
+the wrapped handler if such a file does not exist.
+
 The other is `wrap-resource`. This serves static content from the JVM classpath:
 
 ```clojure
