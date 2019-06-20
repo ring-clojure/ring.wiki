@@ -28,7 +28,7 @@ For example:
 (defn what-is-my-ip [request respond raise]
   (respond {:status 200
             :headers {"Content-Type" "text/plain"}
-            :body (:remote-addr request)})
+            :body (:remote-addr request)}))
 ```
 
 Because these two types of handler have different arities, we can combine them into a handler that can be used synchronously or asynchronously:
