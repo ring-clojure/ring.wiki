@@ -166,4 +166,4 @@ The threading macro (`->`) can be used to chain middleware together:
       (wrap-params)))
 ```
 
-Middleware is used often in Ring, and is used to provide much of its functionality beyond handling raw HTTP requests. Parameters, sessions, and file uploading is all handled by middleware in the Ring standard library.
+Middleware is used often in Ring, and is used to provide much of its functionality beyond handling raw HTTP requests. Parameters, sessions, and file uploading are all handled by middleware in the Ring standard library.
