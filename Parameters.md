@@ -28,7 +28,7 @@ When applied to a handler, the parameter middleware adds three new keys to the r
 For example, if you have a request that looks a little like this:
 
 ```clojure
-{:http-method :get
+{:request-method :get
  :uri "/search"
  :query-string "q=clojure"}
 ```
@@ -36,7 +36,7 @@ For example, if you have a request that looks a little like this:
 Then the `wrap-params` middleware will modify the request into:
 
 ```clojure
-{:http-method :get
+{:request-method :get
  :uri "/search"
  :query-string "q=clojure"
  :query-params {"q" "clojure"}
