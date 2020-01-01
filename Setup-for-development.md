@@ -27,7 +27,7 @@ A simple service returning 'Hello World' in _src/sample.clj_
    :body "Hello world."})
 ```
 
-Add _lein-ring_ to your project file, and configure the ring handler in _src/sample.clj_:
+Add _lein-ring_ and configure the ring handler to your project file, _project.clj_:
 
     :ring {:handler sample/handler}
 
