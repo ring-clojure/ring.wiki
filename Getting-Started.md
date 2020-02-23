@@ -25,7 +25,7 @@ Download dependencies.
 ```bash
 $ lein deps
 ```
-Next, edit `src/hello_world/core.clj` and add a basic handler.
+Next, edit `src/hello-world/core.clj` and add a basic handler.
 
 ```clojure
 (ns hello-world.core)
