@@ -47,10 +47,13 @@ Then at the REPL, run the Jetty adapter with your handler.
 ```clojure
 => (use 'ring.adapter.jetty)
 => (use 'hello-world.core)
-=> (run-jetty handler {:port 3000})
+=> (run-jetty handler {:port  3000
+                       :join? false})
 ```
 
-A web server will now be running at: <http://localhost:3000/>
+A web server will now be running at: <http://localhost:3000/>.
+
+It's a good idea to set the `:join?` option is to false in REPLs. Otherwise the Jetty server will block the thread and the REPL won't process input anymore.
 
 
 [Next Page - Why Use Ring](https://github.com/ring-clojure/ring/wiki/Why-Use-Ring%3F)
