@@ -43,3 +43,5 @@ The `wrap-content-type` middleware chooses a content-type based on the file exte
 The `wrap-not-modified` middleware checks the `Last-Modified` header on the response against the `If-Modified-Since` header on the request. This saves bandwidth by ensuring clients don't need to download resources they've already cached.
 
 Note that this extra middleware needs to wrap around (i.e. come after) the `wrap-resource` or `wrap-file` functions.
+
+[Next Page - Content Types](https://github.com/ring-clojure/ring/wiki/Content-Types)
