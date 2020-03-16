@@ -19,6 +19,8 @@ interface. Without a basic understanding of Ring, you cannot write
 middleware, and you may find debugging your application more
 difficult.
 
+[Next Page - Concepts](https://github.com/ring-clojure/ring/wiki/Concepts)
+
 [1]: http://aws.amazon.com/elasticbeanstalk/
 [2]: http://heroku.com
 [3]: http://compojure.org
