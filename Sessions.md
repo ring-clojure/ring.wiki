@@ -90,3 +90,5 @@ You can write your own session store by implementing the `ring.middleware.sessio
 ```
 
 Note that when writing the session, the key will be nil if this is a new session. The session store should expect this, and generate a new random key. It is very important that this key cannot be guessed, otherwise malicious users could access other people's session data.
+
+[Next Page - File Uploads](https://github.com/ring-clojure/ring/wiki/File-Uploads)
