@@ -45,3 +45,5 @@ This adds a `file` key to the `:params` map of the request where `:tempfile` is 
            :size         51}}
  ...}
 ```
+
+[Next Page - Why Use Ring](https://github.com/ring-clojure/ring/wiki/Reloading)
