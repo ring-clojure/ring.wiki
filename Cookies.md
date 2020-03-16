@@ -36,3 +36,5 @@ So if you wanted to have a secure cookie that expires in one hour, you'd use:
 ```clojure
 {"secret" {:value "foobar", :secure true, :max-age 3600}}
 ```
+
+[Next Page - Sessions](https://github.com/ring-clojure/ring/wiki/Sessions)
