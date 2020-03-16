@@ -27,3 +27,5 @@ You can also add custom mime-types by using the `:mime-types` option:
    your-handler
    {:mime-types {"foo" "text/x-foo"}}))
 ```
+
+[Next Page - Parameters](https://github.com/ring-clojure/ring/wiki/Parameters)
