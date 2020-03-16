@@ -49,4 +49,6 @@ And to return static files or resources:
 
 More information on these functions and others can be found in the [ring.util.response API documentation][1].
 
+[Next Page - Static Resources](https://github.com/ring-clojure/ring/wiki/Static-Resources)
+
 [1]: http://ring-clojure.github.com/ring/ring.util.response.html
