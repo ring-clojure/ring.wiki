@@ -167,3 +167,5 @@ The threading macro (`->`) can be used to chain middleware together:
 ```
 
 Middleware is used often in Ring, and is used to provide much of its functionality beyond handling raw HTTP requests. Parameters, sessions, and file uploading are all handled by middleware in the Ring standard library.
+
+[Next Page - Creating responses](https://github.com/ring-clojure/ring/wiki/Creating-responses)
