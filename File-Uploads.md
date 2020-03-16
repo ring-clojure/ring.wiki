@@ -46,4 +46,4 @@ This adds a `file` key to the `:params` map of the request where `:tempfile` is 
  ...}
 ```
 
-[Next Page - Why Use Ring](https://github.com/ring-clojure/ring/wiki/Reloading)
+[Next Page - Reloading ](https://github.com/ring-clojure/ring/wiki/Reloading)
