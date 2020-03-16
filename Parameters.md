@@ -67,3 +67,5 @@ Then your parameter map would look like:
 ```clojure
 {"x" ["hello", "world"]}
 ```
+
+[Next Page - Cookies](https://github.com/ring-clojure/ring/wiki/Cookies)
