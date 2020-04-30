@@ -40,7 +40,7 @@ A minimal _project.clj_:
                  [ring/ring-jetty-adapter "1.6.3"]
                  [ring/ring-devel "1.6.3"]]
   :ring {:handler sample/handler}
-  :plugins [[lein-ring "0.12.1"]])
+  :plugins [[lein-ring "0.12.5"]])
 ```
 
 Start a development server:
