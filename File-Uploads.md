@@ -27,6 +27,8 @@ A full example:
       wrap-multipart-params))
 ```
 
+Uploaded files can be found with the `:multipart-params` key in the response.
+
 By default, uploads are stored in temporary files that are deleted an hour after being uploaded. This is handled by [ring.middleware.multipart-params.temp-file/temp-file-store](https://github.com/ring-clojure/ring/blob/1.6.3/ring-core/src/ring/middleware/multipart_params/temp_file.clj) function.
 
 For example,
