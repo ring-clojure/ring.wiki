@@ -1,5 +1,4 @@
 * [[Hello World|http://gist.github.com/585915]]
 * [[Hello World with ring.util.response|http://gist.github.com/585921]]
 * [[Form parameters|http://gist.github.com/598020]]
-* [[File Upload|https://gist.github.com/thescalaguy/c743bf7c93f6363f3d22de28c7c9bb3d]]
 * [[Sessions|http://gist.github.com/608048]]
