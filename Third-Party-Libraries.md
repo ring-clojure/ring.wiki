@@ -1,6 +1,8 @@
 ## Adapters
 
 * [http-kit](https://github.com/http-kit/http-kit): Written from scratch for Ring
+* [ring-undertow-adapter](https://github.com/luminus-framework/ring-undertow-adapter): Undertow adapter
+* [aleph](https://github.com/aleph-io/aleph): Netty adapter
 * [ring-httpcore-adapter](https://github.com/mmcgrana/ring-httpcore-adapter): Apache HttpCore adapter
 * [ring-simpleweb-adapter](https://github.com/netmelody/ring-simpleweb-adapter): SimpleWeb adapter
 * [ring-netty-adapter](https://github.com/datskos/ring-netty-adapter): Netty adapter
