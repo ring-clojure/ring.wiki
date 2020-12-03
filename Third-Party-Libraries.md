@@ -41,6 +41,7 @@
 * [ring-rewrite](https://github.com/ebaxt/ring-rewrite): Define and apply rewrite rules
 * [lib-noir](https://github.com/noir-clojure/lib-noir): A set of utilities and helpers for building ring apps
 * [ring-logger](https://github.com/nberger/ring-logger): Log ring requests and responses, using tools.loggging, timbre, or just anything.
+* [ring-range-middleware](https://github.com/patosai/ring-range-middleware): Handles HTTP Range requests
 
 ## Session Stores
 
