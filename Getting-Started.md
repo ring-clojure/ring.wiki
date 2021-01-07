@@ -53,7 +53,7 @@ Then at the REPL, run the Jetty adapter with your handler.
 
 A web server will now be running at: <http://localhost:3000/>.
 
-It's a good idea to set the `:join?` option is to false in REPLs. Otherwise the Jetty server will block the thread and the REPL won't process input anymore.
+It's a good idea to set the `:join?` option to `false` in REPLs — otherwise, the Jetty server will block the thread and the REPL won't process input anymore.
 
 
 [Next Page - Why Use Ring](https://github.com/ring-clojure/ring/wiki/Why-Use-Ring%3F)
