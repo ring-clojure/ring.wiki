@@ -48,4 +48,26 @@ This adds a `file` key to the `:params` map of the request where `:tempfile` is 
  ...}
 ```
 
+Building on the above example, if you wanted to save the tempfile created by the Ring server to a different and/or permanent location on your server, you can use `bean` to get the path information for the tempfile, and a combination of `io/copy` and `io/file` to read the file and save it to that new location:
+
+```
+(def demo-ring-req
+  {:params {"file"
+            {:filename     "words.txt"}
+            :content-type "text/plain"
+            :tempfile     #object[java.io.File ...]
+            :size         51}})
+ 
+(def save-file [req]
+  (let [tmpfilepath (:path (bean (get-in req [:params "file" :tempfile])))
+        custom-path "/your/custom/path/file.txt"]
+    (do
+      (io/copy (io/file tmpfilepath) (io/file custom-path))
+      {:status 200
+       :headers  {"Content-Type" "text/html"}
+       :body (str "File now available for download at: http://localhost:3000/" custom-path)})))
+
+(save-file demo-ring-req)
+```
+
 [Next Page - Reloading ](https://github.com/ring-clojure/ring/wiki/Reloading)
