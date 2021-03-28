@@ -54,7 +54,7 @@ The server will automatically reload any modified files in your source directory
 
 ## Setup using boot
 
-Boot is a build tool for Clojure', http://boot-clj.com
+Boot is a build tool for Clojure', https://boot-clj.github.io/
 
 Create two files
 
