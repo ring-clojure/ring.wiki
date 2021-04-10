@@ -52,6 +52,79 @@ Visit the server at http://localhost:3000
 
 The server will automatically reload any modified files in your source directory.
 
+## Setup using Clojure deps and CLI
+
+Clojure provides command line tools for transitive dependency graph expansion
+and the creation of classpaths. Visit https://clojure.org/guides/deps_and_cli
+for more information.
+
+Create the following project file structure:
+
+```
+.
+├── deps.edn
+├── dev
+│   └── hotreload.clj
+└── src
+    └── sample
+        └── server.clj
+```
+
+Describe the dependencies and classpaths.
+
+```clojure
+;; deps.edn
+{:paths ["src"]
+ :deps
+ {org.clojure/clojure {:mvn/version "1.9.0"}
+  ring/ring-core {:mvn/version "1.6.3"}
+  ring/ring-jetty-adapter {:mvn/version "1.6.3"}}
+ :aliases
+ {:dev
+  {:extra-paths ["dev"]
+   :extra-deps {ring/ring-devel {:mvn/version "1.6.3"}}
+   :main-opts ["-m" "hotreload"]}}}
+```
+
+Create the production server.
+
+```clojure
+;; src/sample/server.clj
+(ns sample.server
+  (:require [ring.adapter.jetty :refer [run-jetty]])
+  (:gen-class))
+(defn handler [request]
+  {:status  200
+   :headers {"Content-Type" "text/plain; charset=UTF-8"}
+   :body    "hello world!\n"})
+(defn -main [& args]
+  (run-jetty handler {:port 3000}))
+```
+
+Start the server with `clojure -M -m sample.server`. Visit
+http://localhost:3000 and confirm the string "hello world!" displays.
+
+Create the development server.
+
+```clojure
+;; dev/hotreload.clj
+(ns hotreload
+  (:require [ring.adapter.jetty :refer [run-jetty]]
+            [ring.middleware.reload :refer [wrap-reload]]
+            [sample.server :refer [handler]])
+  (:gen-class))
+(def dev-handler
+  (wrap-reload #'handler))
+(defn -main [& args]
+  (run-jetty dev-handler {:port 13000}))
+```
+
+Start the server with `clojure -A:dev -M:dev`. Visit
+http://localhost:13000 and confirm the string "hello world!" displays.
+Note, newer Clojure CLI versions do to need the extra `-A:dev` part.
+
+The server will automatically reload any modified files in your source directory.
+
 ## Setup using boot
 
 Boot is a build tool for Clojure', https://boot-clj.github.io/
