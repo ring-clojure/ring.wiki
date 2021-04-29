@@ -11,15 +11,13 @@ benefits:
   Beanstalk][1] and [Heroku][2]
 ////
 WebアプリケーションのベースとしてRingを使用すると、以下のようなメリットがあります。
-メリットがあります。
 
 - Clojureの関数やマップを使ってアプリケーションを書くことができる
 - 自動リロードされる開発サーバでアプリケーションを実行する
 - アプリケーションをJavaサーブレットにコンパイルする
 - アプリケーションをJava warファイルとしてパッケージ化
 - あらかじめ用意されている豊富なミドルウェアを利用できる
-- 作成したアプリケーションを[Amazon Elastic
-  Beanstalk][1]や[Heroku][2]などのクラウド環境にアプリケーションをデプロイすることができます。
+- 作成したアプリケーションを[Amazon Elastic Beanstalk][1]や[Heroku][2]などのクラウド環境にアプリケーションをデプロイすることができます。
 
 ////
 Ring is the current de facto standard base from which to write web
