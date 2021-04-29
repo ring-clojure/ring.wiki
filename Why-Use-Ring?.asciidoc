@@ -1,6 +1,5 @@
 ////
-Using Ring as the basis for your web application has a number of
-benefits:
+Using Ring as the basis for your web application has a number of benefits:
 
 - Write your application using Clojure functions and maps
 - Run your application in an auto-reloading development server
@@ -20,26 +19,14 @@ WebアプリケーションのベースとしてRingを使用すると、以下�
 - 作成したアプリケーションを[Amazon Elastic Beanstalk][1]や[Heroku][2]などのクラウド環境にアプリケーションをデプロイすることができます。
 
 ////
-Ring is the current de facto standard base from which to write web
-applications in Clojure. Higher level frameworks such as [Compojure][3] 
-or [lib-noir][4] use Ring as a common basis.
+Ring is the current de facto standard base from which to write web applications in Clojure. Higher level frameworks such as [Compojure][3] or [lib-noir][4] use Ring as a common basis.
 ////
-Ringは、ClojureでWebアプリケーションを書くための、現在のデファクトスタンダードな基盤です。
-Ringは、ClojureでWebアプリケーションを書くための現在の標準ベースです。Compojure][3]や[lib-noir][4]のような高レベルのフレームワークは、Ringを共通の基盤として使用しています。
-や[lib-noir][4]などの上位フレームワークは、Ringを共通のベースとして使用しています。
+Ringは、ClojureでWebアプリケーションを書くための、現在のデファクトスタンダードな基盤です。Compojure や lib-noir などの高レベルのフレームワークは、Ringを共通の基盤として使用しています。
 
 ////
-Even though Ring provides only a low-level interface, it is useful to
-understand how it works even if you plan to use a higher-level
-interface. Without a basic understanding of Ring, you cannot write
-middleware, and you may find debugging your application more
-difficult.
+Even though Ring provides only a low-level interface, it is useful to understand how it works even if you plan to use a higher-level interface. Without a basic understanding of Ring, you cannot write middleware, and you may find debugging your application more difficult.
 ////
-Ringは低レベルのインターフェースしか提供していませんが、その仕組みを理解しておくと
-リングは低レベルのインターフェイスしか提供していませんが、高レベルのインターフェイスを使用する予定であっても
-を理解しておくと便利です。Ringの基本的な理解がないと、ミドルウェアを書くことができません。
-ミドルウェアを書くことができませんし、アプリケーションのデバッグが難しくなるかもしれません。
-が難しくなります。
+Ringは低レベルのインターフェイスしか提供していませんが、高レベルのインターフェイスを使用する予定であっても、Ringの動作を理解しておくと便利です。Ringの基本を理解していないと、ミドルウェアを作ることができませんし、アプリケーションのデバッグが難しくなるかもしれません。
 
 ////
 [Next Page - Concepts](https://github.com/ring-clojure/ring/wiki/Concepts)
