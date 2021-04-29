@@ -1,4 +1,3 @@
-////
 Using Ring as the basis for your web application has a number of benefits:
 
 - Write your application using Clojure functions and maps
@@ -8,30 +7,12 @@ Using Ring as the basis for your web application has a number of benefits:
 - Take advantage of a large selection of pre-written middleware
 - Deploy your application in cloud environments like [Amazon Elastic
   Beanstalk][1] and [Heroku][2]
-////
-WebアプリケーションのベースとしてRingを使用すると、以下のようなメリットがあります。
 
-- Clojureの関数やマップを使ってアプリケーションを書くことができる
-- 自動リロードされる開発サーバでアプリケーションを実行する
-- アプリケーションをJavaサーブレットにコンパイルする
-- アプリケーションをJava warファイルとしてパッケージ化
-- あらかじめ用意されている豊富なミドルウェアを利用できる
-- 作成したアプリケーションを[Amazon Elastic Beanstalk][1]や[Heroku][2]などのクラウド環境にアプリケーションをデプロイすることができます。
-
-////
 Ring is the current de facto standard base from which to write web applications in Clojure. Higher level frameworks such as [Compojure][3] or [lib-noir][4] use Ring as a common basis.
-////
-Ringは、ClojureでWebアプリケーションを書くための、現在のデファクトスタンダードな基盤です。Compojure や lib-noir などの高レベルのフレームワークは、Ringを共通の基盤として使用しています。
 
-////
 Even though Ring provides only a low-level interface, it is useful to understand how it works even if you plan to use a higher-level interface. Without a basic understanding of Ring, you cannot write middleware, and you may find debugging your application more difficult.
-////
-Ringは低レベルのインターフェイスしか提供していませんが、高レベルのインターフェイスを使用する予定であっても、Ringの動作を理解しておくと便利です。Ringの基本を理解していないと、ミドルウェアを作ることができませんし、アプリケーションのデバッグが難しくなるかもしれません。
 
-////
 [Next Page - Concepts](https://github.com/ring-clojure/ring/wiki/Concepts)
-////
-[次のページ - Concepts](https://github.com/ring-clojure/ring/wiki/Concepts)
 
 
 [1]: http://aws.amazon.com/elasticbeanstalk/
