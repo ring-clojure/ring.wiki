@@ -47,7 +47,7 @@ Then at the REPL, run the Jetty adapter with your handler.
 ```clojure
 => (use 'ring.adapter.jetty)
 => (use 'hello-world.core)
-=> (run-jetty handler {:port  3000
+=> (run-jetty handler {:port 3000
                        :join? false})
 ```
 
