@@ -38,7 +38,7 @@ curl -XPOST  "http://localhost:3000" -F file=@words.txt
 
 This adds a `file` key to the `:params` map of the request where `:tempfile` is a `java.io.File` object that contains the uploaded data. You can use this to perform any further processing you want.
 
-```
+```clojure
 {...
  :params
   {"file" {:filename     "words.txt"
@@ -50,7 +50,7 @@ This adds a `file` key to the `:params` map of the request where `:tempfile` is 
 
 Building on the above example, if you wanted to save the tempfile created by the Ring server to a different and/or permanent location on your server, you can use `bean` to get the path information for the tempfile, and a combination of `io/copy` and `io/file` to read the file and save it to that new location:
 
-```
+```clojure
 (def demo-ring-req
   {:params {"file"
             {:filename     "words.txt"}
