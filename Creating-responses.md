@@ -51,4 +51,4 @@ More information on these functions and others can be found in the [ring.util.re
 
 [Next Page - Static Resources](https://github.com/ring-clojure/ring/wiki/Static-Resources)
 
-[1]: http://ring-clojure.github.com/ring/ring.util.response.html
+[1]: http://ring-clojure.github.io/ring/ring.util.response.html
