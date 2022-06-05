@@ -58,14 +58,13 @@ Building on the above example, if you wanted to save the tempfile created by the
             :tempfile     #object[java.io.File ...]
             :size         51}})
  
-(def save-file [req]
+(defn save-file [req]
   (let [tmpfilepath (:path (bean (get-in req [:params "file" :tempfile])))
         custom-path "/your/custom/path/file.txt"]
-    (do
-      (io/copy (io/file tmpfilepath) (io/file custom-path))
-      {:status 200
-       :headers  {"Content-Type" "text/html"}
-       :body (str "File now available for download at: http://localhost:3000/" custom-path)})))
+    (io/copy (io/file tmpfilepath) (io/file custom-path))
+    {:status 200
+     :headers  {"Content-Type" "text/html"}
+     :body (str "File now available for download at: http://localhost:3000/" custom-path)}))
 
 (save-file demo-ring-req)
 ```
