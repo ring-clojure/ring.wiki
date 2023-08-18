@@ -14,6 +14,7 @@ Ring is a low-level interface and library for building web applications in the [
 * [[Cookies]]
 * [[Sessions]]
 * [[File Uploads]]
+* [[WebSockets]]
 * [[Reloading]]
 * [[Interactive Development]]
 * [[API|http://ring-clojure.github.io/ring/]]
