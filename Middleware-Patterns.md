@@ -1,6 +1,6 @@
 ### Adding keys to the request map
 
-Keys can be added to the request map to pass additonal information to the handler and other middleware.
+Keys can be added to the request map to pass additional information to the handler and other middleware.
 
 Here is an example that adds a `:user` key to the request, if there is a user ID in the session.
 
