@@ -35,15 +35,21 @@ Listeners can handle five events:
 | on-error   | socket throwable   | An error occurs.                |
 | on-close   | socket code reason | The WebSocket is closed.        |
 
+There is also an optional `PingListener` protocol that adds the following event:
+
+| Event      | Parameters         | Description                     |
+|------------|--------------------|---------------------------------|
+| on-ping    | socket buffer      | Server receives a 'ping' frame. |
+
 The parameters have the following types:
 
-| Parameter | Type                            |
-|-----------|---------------------------------|
-| socket    | satisfies ring.websocket/Socket |
-| message   | String or java.nio.ByteBuffer   |
-| buffer    | java.nio.ByteBuffer             |
-| code      | int                             |
-| reason    | String                          |
+| Parameter | Type                                            |
+|-----------|-------------------------------------------------|
+| socket    | satisfies ring.websocket/Socket                 |
+| message   | java.lang.CharSequence or java.nio.ByteBuffer   |
+| buffer    | java.nio.ByteBuffer                             |
+| code      | int                                             |
+| reason    | String                                          |
 
 ## Sockets
 
