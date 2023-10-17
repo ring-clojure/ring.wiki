@@ -31,7 +31,7 @@ Listeners can handle five events:
 |------------|--------------------|---------------------------------|
 | on-open    | socket             | WebSocket is first opened.      |
 | on-message | socket message     | Server receives a message.      |
-| on-pong    | socket buffer      | Server receives a 'pong' frame. |
+| on-pong    | socket buffer      | Server receives a 'PONG' frame. |
 | on-error   | socket throwable   | An error occurs.                |
 | on-close   | socket code reason | The WebSocket is closed.        |
 
@@ -39,17 +39,17 @@ There is also an optional `ring.websocket.protocols/PingListener` protocol that 
 
 | Event      | Parameters         | Description                     |
 |------------|--------------------|---------------------------------|
-| on-ping    | socket buffer      | Server receives a 'ping' frame. |
+| on-ping    | socket buffer      | Server receives a 'PING' frame. |
 
 The parameters have the following types:
 
-| Parameter | Type                                            |
-|-----------|-------------------------------------------------|
-| socket    | satisfies ring.websocket/Socket                 |
-| message   | java.lang.CharSequence or java.nio.ByteBuffer   |
-| buffer    | java.nio.ByteBuffer                             |
-| code      | int                                             |
-| reason    | String                                          |
+| Parameter | Type                                              |
+|-----------|---------------------------------------------------|
+| socket    | satisfies `ring.websocket.protocols/Socket`       |
+| message   | `java.lang.CharSequence` or `java.nio.ByteBuffer` |
+| buffer    | `java.nio.ByteBuffer`                             |
+| code      | `int`                                             |
+| reason    | `String`                                          |
 
 ## Sockets
 
