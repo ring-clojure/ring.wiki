@@ -21,7 +21,7 @@ Here's an example of the syntax:
         (ws/send socket message)))}})
 ```
 
-The connection is upgraded to a WebSocket when the adapter receives a map with the `:ring.websocket/listener` key. The associated value of the key must satisfy to the `ring.websocket/Listener` protocol. Normal Clojure maps satisfy this protocol, so they are a convenient way of creating a listener.
+The connection is upgraded to a WebSocket when the adapter receives a map with the `:ring.websocket/listener` key. The associated value of the key must satisfy to the `ring.websocket.protocols/Listener` protocol. Normal Clojure maps satisfy this protocol, so they are a convenient way of creating a listener.
 
 ## Listeners
 
@@ -35,7 +35,7 @@ Listeners can handle five events:
 | on-error   | socket throwable   | An error occurs.                |
 | on-close   | socket code reason | The WebSocket is closed.        |
 
-There is also an optional `PingListener` protocol that adds the following event:
+There is also an optional `ring.websocket.protocols/PingListener` protocol that adds the following event:
 
 | Event      | Parameters         | Description                     |
 |------------|--------------------|---------------------------------|
