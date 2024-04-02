@@ -9,7 +9,7 @@ Here's an example of the syntax:
   (:require [ring.websocket :as ws]))
 
 (defn echo-handler [request]
-  (assert (ws/websocket-request? request))
+  (assert (ws/upgrade-request? request))
   {::ws/listener
    {:on-open
     (fn [socket]
