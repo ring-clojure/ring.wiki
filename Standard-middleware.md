@@ -1,9 +1,9 @@
 Here is a list of middlewares available in Ring itself:
 
 * In `ring/ring-core`:
-   * [wrap-cookies](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/cookies.clj#L124) (ring.middleware.cookies)
-   * [wrap-file](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/file.clj#L14) (ring.middleware.file)
-   * [wrap-file-info](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/file_info.clj#L89) (ring.middleware.file-info)
+   * [wrap-cookies](https://github.com/mmcgrana/ring/blob/6b8d49196a1d4dd254e7905d63c19c7f5729439d/ring-core/src/ring/middleware/cookies.clj#L135) (ring.middleware.cookies)
+   * [wrap-file](https://github.com/mmcgrana/ring/blob/6b8d49196a1d4dd254e7905d63c19c7f5729439d/ring-core/src/ring/middleware/file.clj#L14) (ring.middleware.file)
+   * [wrap-file-info](https://github.com/mmcgrana/ring/blob/6b8d49196a1d4dd254e7905d63c19c7f5729439d/ring-core/src/ring/middleware/file_info.clj#L30) (ring.middleware.file-info)
    * [wrap-flash](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/flash.clj#L4) (ring.middleware.flash)
    * [wrap-keyword-params](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/keyword_params.clj#L15) (ring.middleware.keyword-params)
    * [wrap-multipart-params](https://github.com/mmcgrana/ring/blob/master/ring-core/src/ring/middleware/multipart_params.clj#L60) (ring.middleware.multipart-params
