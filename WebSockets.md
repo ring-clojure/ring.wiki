@@ -65,3 +65,4 @@ A socket is passed to each listener function. Sockets allow you to respond to me
 | `(pong socket data)`                 | Send an unrequested pong with a ByteBuffer of application data.      |
 | `(close socket)`                     | Close the WebSocket normally.                                        |
 | `(close socket code reason)`         | Close the WebSocket with a custom code (int) and reason (String).    |
+| `(open? socket)`                     | Returns true if the Socket is open, false otherwise.                 |
